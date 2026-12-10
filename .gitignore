@@ -1,0 +1,27 @@
+# Dependencies (kept out in case tooling is added later)
+node_modules/
+vendor/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs and temp output
+*.log
+npm-debug.log*
+dist/
+build/
